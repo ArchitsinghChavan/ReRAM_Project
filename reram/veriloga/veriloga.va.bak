@@ -1,0 +1,9 @@
+// VerilogA for smh47_lib, reram, veriloga
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+module reram;
+
+
+endmodule
